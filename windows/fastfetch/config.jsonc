@@ -4,7 +4,7 @@
 
     "logo": {
         "type": "sixel",
-        "source": "C:/Users/asr/Pictures/pfp/me.jpg.jpg",
+        "source": "path_to_image",
         "width": 24,
         "height": 12,
         "padding": {
